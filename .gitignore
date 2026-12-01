@@ -1,0 +1,43 @@
+# Ambiente e segredos (nunca commitar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret*
+*credentials*.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Banco de dados e arquivos financeiros locais (nunca commitar)
+data/
+imports/
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.ofx
+*.qfx
+*.csv
+!tests/fixtures/*.csv
+*.pdf
+*.age
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# SO / Editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
